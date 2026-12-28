@@ -1,0 +1,18 @@
+{
+  "name": "h4tech",
+  "description": "Claude Code plugins from the H4Tech AI Security Series",
+  "owner": {
+    "name": "H4Tech",
+    "url": "https://h4te.ch"
+  },
+  "plugins": [
+    {
+      "name": "ai-security",
+      "source": "./skills/h4tech-ai-security",
+      "description": "Security rules and checks from the H4Tech AI Security Series, for code and AI agent setups. Grows as parts are published.",
+      "homepage": "https://h4te.ch/series/ai-security",
+      "repository": "https://github.com/hfourtech/web_app_ai_security",
+      "license": "MIT"
+    }
+  ]
+}

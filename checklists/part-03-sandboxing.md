@@ -1,6 +1,6 @@
 # Checklist: processes and sandboxes
 
-From [Part 3: Processes, Threads and Privilege Boundaries](../parts/part-03-processes-privilege-boundaries.md#do-this-now). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
+From [Part 3: Processes, Threads and Privilege Boundaries](https://h4te.ch/blog/processes-privilege-boundaries#do-this-now). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
 
 **The agent's sandbox**
 

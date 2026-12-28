@@ -1,6 +1,6 @@
 # Checklist: networking
 
-From [Part 1: What Really Happens When Your Browser (or Agent) Talks to a Server](../parts/part-01-security-networking-basics.md#do-this-now). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
+From [Part 1: What Really Happens When Your Browser (or Agent) Talks to a Server](https://h4te.ch/blog/security-networking-basics#do-this-now). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
 
 **Agents and outbound traffic**
 

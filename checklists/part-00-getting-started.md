@@ -1,6 +1,6 @@
 # Checklist: getting started
 
-From [Part 0: The AI Security Wake-Up Call](../README.md#ten-things-you-can-start-this-week). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
+From [Part 0: The AI Security Wake-Up Call](https://h4te.ch/blog/ai-security-wake-up-call#ten-things-you-can-start-this-week). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
 
 **Know what you have**
 

@@ -1,6 +1,6 @@
 # Checklist: users, files and permissions
 
-From [Part 2: Users, Files and Permissions](../parts/part-02-os-permissions-model.md#do-this-now). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
+From [Part 2: Users, Files and Permissions](https://h4te.ch/blog/os-permissions-model#do-this-now). To track progress, paste this list into a GitHub issue, where the boxes can be ticked.
 
 **Your machine**
 
