@@ -1,6 +1,6 @@
-# H4Tech AI Security Series
+# H4 Tech AI Security Series
 
-Web, app and AI security from the basics, one topic a week, for people who build with AI agents. **Read the articles and join the weekly activities on the [H4Tech blog](https://h4te.ch/series/ai-security).** This repo holds what you can use alongside them:
+Web, app and AI security from the basics, one topic a week, for people who build with AI agents. **Read the articles and join the weekly activities on the [H4 Tech blog](https://h4te.ch/series/ai-security).** This repo holds what you can use alongside them:
 
 | Where | What you'll find |
 |---|---|
@@ -25,7 +25,7 @@ New here? Start with [Part 0: The AI Security Wake-Up Call](https://h4te.ch/blog
 | 2 | [Users, files and permissions](https://h4te.ch/blog/os-permissions-model) | [Permissions](checklists/part-02-permissions.md) | [PDF](https://h4te.ch/cheat-sheets/os-permissions-model.pdf) | [File modes](examples/part-02-file-modes/) |
 | 3 | [Processes, threads and privilege boundaries](https://h4te.ch/blog/processes-privilege-boundaries) | [Sandboxing](checklists/part-03-sandboxing.md) | [PDF](https://h4te.ch/cheat-sheets/processes-privilege-boundaries.pdf) | [Inherited secrets](examples/part-03-child-env/) |
 
-A new part comes out every Friday. Follow the [RSS feed](https://h4te.ch/rss.xml) or [H4Tech on LinkedIn](https://www.linkedin.com/company/h4techs/) to hear about it.
+A new part comes out every Friday. Follow the [RSS feed](https://h4te.ch/rss.xml) or [H4 Tech on LinkedIn](https://www.linkedin.com/company/h4techs/) to hear about it.
 
 ## Use the skill in Claude Code
 
@@ -164,4 +164,4 @@ Found a rule that's wrong, or have one to suggest? See [CONTRIBUTING.md](CONTRIB
 ## Licence
 
 - **The skill and the examples** are under the MIT License ([skill](skills/h4tech-ai-security/LICENSE), [examples](examples/LICENSE)). You can use, change and share them.
-- **Everything else**, including the checklists, is © 2026 H4Tech, all rights reserved. You're welcome to paste the checklists into your own issues and internal documents.
+- **Everything else**, including the checklists, is © 2026 H4 Tech Solutions Private Limited, all rights reserved. You're welcome to paste the checklists into your own issues and internal documents.

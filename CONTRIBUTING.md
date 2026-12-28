@@ -29,7 +29,7 @@ Check first that an existing rule doesn't cover it. Extending one is better than
 
 - **Skill rules** are in `skills/h4tech-ai-security/references/`. Follow the format of the rules around yours, and test any search command on a sample that has the flaw and one that doesn't.
 - **Examples** should stay tiny: one flaw, standard library only, and a test in `examples/test_examples.py` that shows both the flaw and the fix. Never include real secrets.
-- **Checklists** are maintained by H4Tech and match the articles. Please open an issue instead of a pull request. For the articles and cheat sheets, comment on the [blog post](https://h4te.ch/series/ai-security) or open an issue.
+- **Checklists** are maintained by H4 Tech and match the articles. Please open an issue instead of a pull request. For the articles and cheat sheets, comment on the [blog post](https://h4te.ch/series/ai-security) or open an issue.
 
 Contributions to the skill and the examples are accepted under their MIT License ([skill](skills/h4tech-ai-security/LICENSE), [examples](examples/LICENSE)).
 

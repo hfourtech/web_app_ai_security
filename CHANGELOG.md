@@ -1,6 +1,6 @@
 # Changelog
 
-What's new in this repo, newest first. Articles are on the [H4Tech blog](https://h4te.ch/series/ai-security).
+What's new in this repo, newest first. Articles are on the [H4 Tech blog](https://h4te.ch/series/ai-security).
 
 ## 2026-12-28
 

@@ -1,6 +1,6 @@
 ---
 name: h4tech-ai-security
-description: Security rules and checks from the H4Tech AI Security Series, for writing, reviewing or auditing code and AI agent setups. Use when asked for a security check or hardening, and when a task involves fetching URLs, outbound requests or TLS settings, file permissions, sudo, credentials or .env files, install scripts, Dockerfiles, containers or sandboxes, MCP servers, hooks, or what a coding agent is allowed to do.
+description: Security rules and checks from the H4 Tech AI Security Series, for writing, reviewing or auditing code and AI agent setups. Use when asked for a security check or hardening, and when a task involves fetching URLs, outbound requests or TLS settings, file permissions, sudo, credentials or .env files, install scripts, Dockerfiles, containers or sandboxes, MCP servers, hooks, or what a coding agent is allowed to do.
 license: MIT
 metadata:
   version: "0.3"
@@ -8,7 +8,7 @@ metadata:
   updated: "2026-12-27"
 ---
 
-# H4Tech AI Security
+# H4 Tech AI Security
 
 These rules come from a weekly series and grow with it. They cover only the topics listed below.
 
